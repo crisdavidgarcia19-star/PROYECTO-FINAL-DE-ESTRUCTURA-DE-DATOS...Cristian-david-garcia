@@ -83,24 +83,4 @@ Antes de entregar, ejecutar el programa en el computador del equipo y tomar capt
 9. Consultar anterior y posterior, incluyendo un caso en que alguno no exista.
 10. Probar entradas no válidas y salir del programa para comprobar el mensaje de liberación de memoria.
 
-**Importante:** las capturas de esta carpeta deben ser tomadas por los integrantes en su propio computador. No se incluyen imágenes simuladas como si fueran pruebas reales.
 
-## Integrantes
-
-Completar antes de publicar:
-
-- Nombre completo del integrante 1: ______________________________
-- Nombre completo del integrante 2 (si aplica): ______________________________
-- Si el trabajo es individual, escribir expresamente: Trabajo individual.
-
-## Publicación en GitHub
-
-1. Crear un repositorio público o dar acceso al docente.
-2. Subir `main.c`, `arbol.c`, `arbol.h`, `README.md` y la carpeta `evidencias/` con las capturas reales.
-3. No subir el ejecutable `contenedores.exe`, archivos temporales ni archivos del compilador.
-4. Verificar que el repositorio se pueda descargar y compilar siguiendo las instrucciones anteriores.
-5. Enviar al docente la URL del repositorio.
-
-## Nota
-
-El código fuente no contiene comentarios, de acuerdo con la indicación del documento del proyecto. Las explicaciones se encuentran en este README.
