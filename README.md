@@ -68,19 +68,5 @@ En Linux o macOS:
 - **Inorden:** visita izquierda, raíz y derecha. En un ABB muestra los identificadores en orden ascendente, por eso se usa para el inventario ordenado.
 - **Postorden:** visita izquierda, derecha y raíz. Se implementa de forma recursiva y es apropiado cuando se necesita procesar los hijos antes que el nodo padre; también es el orden utilizado para liberar los nodos.
 
-## Pruebas que debe realizar el equipo
-
-Antes de entregar, ejecutar el programa en el computador del equipo y tomar capturas propias donde se vean el comando, los datos, el resultado y el reloj del sistema. Guardarlas en `evidencias/`.
-
-1. Compilar con GCC sin errores y mostrar el comando utilizado.
-2. Registrar varios contenedores y comprobar que los identificadores no se repitan.
-3. Buscar un identificador existente y uno que no exista.
-4. Actualizar el estado de un contenedor.
-5. Mostrar los tres recorridos.
-6. Comprobar el conteo y el peso total.
-7. Probar eliminación de un nodo hoja, un nodo con un hijo y un nodo con dos hijos. Para preparar cada caso, registrar suficientes contenedores y observar el árbol con el recorrido inorden.
-8. Consultar un intervalo con resultados y otro sin resultados; comprobar cantidad y peso.
-9. Consultar anterior y posterior, incluyendo un caso en que alguno no exista.
-10. Probar entradas no válidas y salir del programa para comprobar el mensaje de liberación de memoria.
 
 
